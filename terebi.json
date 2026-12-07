@@ -19,7 +19,7 @@
 
   "frames": [
     { "ident": "stationIdent" },
-    { "image": "rbxassetid://77190979428984", "duration": 1, "showLogo": true },
+    { "image": "rbxassetid://77190979428984", "duration": 1, "showLogo": false },
     { "image": "rbxassetid://102841682622801", "duration": 1, "showLogo": true },
     { "image": "rbxassetid://77190979428984", "duration": 1, "showLogo": true },
     { "image": "rbxassetid://102841682622801", "duration": 1, "showLogo": true },
