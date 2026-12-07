@@ -2,7 +2,7 @@
   "defaultLogoImage": "rbxassetid://134483333597016",
 
   "idents": {
-    "stationIdent": [
+    "bumper": [
       { "image": "rbxassetid://0", "duration": 0.01, "showLogo": false },
       { "image": "rbxassetid://0", "duration": 0.01, "showLogo": false }
     ]
@@ -18,7 +18,7 @@
   },
 
   "frames": [
-    { "ident": "stationIdent" },
+    { "ident": "bumper" },
     { "image": "rbxassetid://77190979428984", "duration": 1, "showLogo": false },
     { "image": "rbxassetid://102841682622801", "duration": 1, "showLogo": true },
     { "image": "rbxassetid://77190979428984", "duration": 1, "showLogo": true },
@@ -54,13 +54,16 @@
     { "image": "rbxassetid://74503002173980", "duration": 1, "showLogo": false },
     
     { "cutoff": "standardCutoff" },
+    { "ident": "bumper" },
 
     { "image": "rbxassetid://77571858874427", "duration": 5, "showLogo": false },
         { "image": "rbxassetid://111856290727133", "duration": 5, "showLogo": false },
-        { "image": "rbxassetid://16599843165", "duration": 5, "showLogo": false },
         { "image": "rbxassetid://121593767168801", "duration": 5, "showLogo": false },
-        { "image": "rbxassetid://109536250412258", "duration": 5, "showLogo": false },
-        { "image": "rbxassetid://91374417817429", "duration": 5, "showLogo": false },
+        { "image": "rbxassetid://109536250412258", "duration": 0.05, "showLogo": false },
+        { "image": "rbxassetid://91374417817429", "duration": 0.05, "showLogo": false },
+            { "image": "rbxassetid://138134990866215", "duration": 5, "showLogo": false },
+                { "image": "rbxassetid://137835744653509", "duration": 5, "showLogo": false },
+                    { "image": "rbxassetid://70523887783243", "duration": 5, "showLogo": false },
         { "cutoff": "standardCutoff" }
   ]
 }
