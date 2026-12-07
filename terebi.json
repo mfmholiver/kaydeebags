@@ -43,17 +43,24 @@
     { "image": "rbxassetid://127684974983561", "duration": 1, "showLogo": true },
     { "image": "rbxassetid://71745994582978", "duration": 5, "showLogo": true },
     
-        { "image": "rbxassetid://125452853205990", "duration": 1, "showLogo": true },
-            { "image": "rbxassetid://95350807800091", "duration": 1, "showLogo": true },
-                { "image": "rbxassetid://129538211989967", "duration": 1, "showLogo": true },
-                { "image": "rbxassetid://90136613768518", "duration": 4, "showLogo": true },
+    { "image": "rbxassetid://125452853205990", "duration": 1, "showLogo": true },
+    { "image": "rbxassetid://95350807800091", "duration": 1, "showLogo": true },
+    { "image": "rbxassetid://129538211989967", "duration": 1, "showLogo": true },
+    { "image": "rbxassetid://90136613768518", "duration": 4, "showLogo": true },
     
-                { "image": "rbxassetid://133384000459708", "duration": 1, "showLogo": true },
-                    { "image": "rbxassetid://131322810069029", "duration": 1, "showLogo": true },
-                        { "image": "rbxassetid://74503002173980", "duration": 4, "showLogo": true },
-                            { "image": "rbxassetid://74503002173980", "duration": 1, "showLogo": false },
+    { "image": "rbxassetid://133384000459708", "duration": 1, "showLogo": true },
+    { "image": "rbxassetid://131322810069029", "duration": 1, "showLogo": true },
+    { "image": "rbxassetid://74503002173980", "duration": 4, "showLogo": true },
+    { "image": "rbxassetid://74503002173980", "duration": 1, "showLogo": false },
+    
+    { "cutoff": "standardCutoff" },
 
-    
-    { "cutoff": "standardCutoff" }
+    { "image": "rbxassetid://77571858874427", "duration": 5, "showLogo": false },
+        { "image": "rbxassetid://111856290727133", "duration": 5, "showLogo": false },
+        { "image": "rbxassetid://16599843165", "duration": 5, "showLogo": false },
+        { "image": "rbxassetid://121593767168801", "duration": 5, "showLogo": false },
+        { "image": "rbxassetid://109536250412258", "duration": 5, "showLogo": false },
+        { "image": "rbxassetid://91374417817429", "duration": 5, "showLogo": false },
+        { "cutoff": "standardCutoff" }
   ]
 }
