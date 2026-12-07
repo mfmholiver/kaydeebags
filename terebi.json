@@ -3,8 +3,8 @@
 
   "idents": {
     "stationIdent": [
-      { "image": "rbxassetid://75057404051858", "duration": 0.4, "showLogo": false },
-      { "image": "rbxassetid://75057404051858", "duration": 0.6, "showLogo": false }
+      { "image": "rbxassetid://0", "duration": 0.01, "showLogo": false },
+      { "image": "rbxassetid://0", "duration": 0.01, "showLogo": false }
     ]
   },
 
