@@ -1,0 +1,14 @@
+{
+  "S01": {
+    "pos": [120, 14, -340],
+    "zh": ["rbxassetid://0", 120],
+    "pt": ["rbxassetid://0", 280],
+    "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+  },
+  "S02": {
+    "pos": [180, 14, -410],
+    "zh": ["rbxassetid://0", 135],
+    "pt": ["rbxassetid://0", 310],
+    "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+  }
+}
