@@ -1,0 +1,55 @@
+{
+  "companies": {
+    "TCM": {
+      "color": [104, 144, 212],
+      "welcome": {
+        "image": "rbxassetid://0",
+        "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+      },
+      "thankYou": {
+        "image": "rbxassetid://0",
+        "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+      },
+      "notInService": {
+        "image": "rbxassetid://0",
+        "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+      },
+      "specialAudio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+    }
+  },
+  "routes": {
+    "101X": {
+      "company": "TCM",
+      "destName": "Outer Harbour Ferry Terminal",
+      "routeImg": "rbxassetid://0",
+      "destImg": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" },
+      "indicators": {
+        "nextStop": {
+          "zh": "rbxassetid://0",
+          "pt": "rbxassetid://0",
+          "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+        },
+        "arrived": {
+          "zh": "rbxassetid://0",
+          "pt": "rbxassetid://0",
+          "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+        },
+        "nextTerminus": {
+          "zh": "rbxassetid://0",
+          "pt": "rbxassetid://0",
+          "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+        },
+        "arrivedTerminus": {
+          "zh": "rbxassetid://0",
+          "pt": "rbxassetid://0",
+          "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+        }
+      },
+      "stops": [
+        { "id": "S01", "announceOnArrive": true },
+        { "id": "S02", "announceOnArrive": false },
+        { "id": "S03", "announceOnArrive": true }
+      ]
+    }
+  }
+}
