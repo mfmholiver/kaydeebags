@@ -2,27 +2,23 @@
   "companies": {
     "TCM": {
       "color": [104, 144, 212],
-      "languages": ["zh", "pt", "en"],
+      "languages": ["zh", "pt"],
       "indicators": {
         "nextStop": {
-          "zh": "rbxassetid://0",
-          "pt": "rbxassetid://0",
-          "en": "rbxassetid://0"
+          "zh": "rbxassetid://135966096511487",
+          "pt": "rbxassetid://83570669370150"
         },
         "arrived": {
-          "zh": "rbxassetid://0",
-          "pt": "rbxassetid://0",
-          "en": "rbxassetid://0"
+          "zh": "rbxassetid://109552632664298",
+          "pt": "rbxassetid://138392053946272"
         },
         "nextTerminus": {
-          "zh": "rbxassetid://0",
-          "pt": "rbxassetid://0",
-          "en": "rbxassetid://0"
+          "zh": "rbxassetid://104420731584045",
+          "pt": "rbxassetid://101819481735485"
         },
         "arrivedTerminus": {
-          "zh": "rbxassetid://0",
-          "pt": "rbxassetid://0",
-          "en": "rbxassetid://0"
+          "zh": "rbxassetid://71558117327594",
+          "pt": "rbxassetid://140028277439890"
         }
       }
     }
@@ -30,19 +26,17 @@
   "routes": {
     "101X": {
       "company": "TCM",
-      "languages": ["zh", "pt", "en"],
+      "languages": ["zh", "pt"],
       "destNameChi": "外港客運碼頭",
       "destNameEng": "Outer Harbour Ferry Terminal",
-      "routeImg": "rbxassetid://0",
+      "routeImg": "rbxassetid://99488256717869",
       "destImg": {
-        "zh": "rbxassetid://0",
-        "pt": "rbxassetid://0",
-        "en": "rbxassetid://0"
+        "zh": "rbxassetid://71574333048658",
+        "pt": "rbxassetid://119840894298246"
       },
       "welcome": {
         "zh": "rbxassetid://0",
-        "pt": "rbxassetid://0",
-        "en": "rbxassetid://0"
+        "pt": "rbxassetid://0"
       },
       "stops": [
         { "id": "S01", "announceOnArrive": true },
