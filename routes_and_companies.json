@@ -2,48 +2,46 @@
   "companies": {
     "TCM": {
       "color": [104, 144, 212],
-      "welcome": {
-        "image": "rbxassetid://0",
-        "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
-      },
-      "thankYou": {
-        "image": "rbxassetid://0",
-        "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
-      },
-      "notInService": {
-        "image": "rbxassetid://0",
-        "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
-      },
-      "specialAudio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+      "languages": ["zh", "pt", "en"]
     }
   },
   "routes": {
     "101X": {
       "company": "TCM",
+      "languages": ["zh", "pt", "en"],
       "destNameChi": "外港客運碼頭",
       "destNameEng": "Outer Harbour Ferry Terminal",
       "routeImg": "rbxassetid://0",
-      "destImg": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" },
+      "destImg": {
+        "zh": "rbxassetid://0",
+        "pt": "rbxassetid://0",
+        "en": "rbxassetid://0"
+      },
+      "welcome": {
+        "zh": "rbxassetid://0",
+        "pt": "rbxassetid://0",
+        "en": "rbxassetid://0"
+      },
       "indicators": {
         "nextStop": {
           "zh": "rbxassetid://0",
           "pt": "rbxassetid://0",
-          "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+          "en": "rbxassetid://0"
         },
         "arrived": {
           "zh": "rbxassetid://0",
           "pt": "rbxassetid://0",
-          "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+          "en": "rbxassetid://0"
         },
         "nextTerminus": {
           "zh": "rbxassetid://0",
           "pt": "rbxassetid://0",
-          "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+          "en": "rbxassetid://0"
         },
         "arrivedTerminus": {
           "zh": "rbxassetid://0",
           "pt": "rbxassetid://0",
-          "audio": { "zh": "rbxassetid://0", "pt": "rbxassetid://0" }
+          "en": "rbxassetid://0"
         }
       },
       "stops": [
