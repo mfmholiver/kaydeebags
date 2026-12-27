@@ -1,6 +1,6 @@
 {
   "companies": {
-    "TCM": {
+    "KAYDEE": {
       "color": [104, 144, 212],
       "languages": ["zh", "pt"],
       "indicators": {
@@ -25,7 +25,7 @@
   },
   "routes": {
     "101X": {
-      "company": "TCM",
+      "company": "KAYDEE",
       "languages": ["zh", "pt"],
       "destNameChi": "外港客運碼頭",
       "destNameEng": "Outer Harbour Ferry Terminal",
@@ -33,6 +33,26 @@
       "destImg": {
         "zh": "rbxassetid://71574333048658",
         "pt": "rbxassetid://119840894298246"
+      },
+      "welcome": {
+        "zh": "rbxassetid://0",
+        "pt": "rbxassetid://0"
+      },
+      "stops": [
+        { "id": "S01", "announceOnArrive": true },
+        { "id": "S02", "announceOnArrive": false },
+        { "id": "S03", "announceOnArrive": true }
+      ]
+    },
+     "60": {
+      "company": "KAYDEE",
+      "languages": ["zh", "pt"],
+      "destNameChi": "外港客運碼頭",
+      "destNameEng": "Outer Harbour Ferry Terminal",
+      "routeImg": "rbxtemp://223",
+      "destImg": {
+        "zh": "rbxtemp://224",
+        "pt": "rbxtemp://225"
       },
       "welcome": {
         "zh": "rbxassetid://0",
