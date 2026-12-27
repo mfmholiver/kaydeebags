@@ -49,10 +49,10 @@
       "languages": ["zh", "pt"],
       "destNameChi": "外港客運碼頭",
       "destNameEng": "Outer Harbour Ferry Terminal",
-      "routeImg": "rbxtemp://223",
+      "routeImg": "rbxassetid://112425378603951",
       "destImg": {
-        "zh": "rbxtemp://224",
-        "pt": "rbxtemp://225"
+        "zh": "rbxassetid://75744643603414",
+        "pt": "rbxassetid://140359959671180"
       },
       "welcome": {
         "zh": "rbxassetid://0",
